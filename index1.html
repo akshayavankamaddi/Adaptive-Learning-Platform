@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adaptive Learning Platform</title>
+  <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+
+<header>
+  <h1>Adaptive Learning Platform</h1>
+  <p>Smart Study • Automated Assessments • Progress Tracking</p>
+</header>
+
+<main>
+  <!-- Study Material Upload -->
+  <div class="card">
+    <h3>Study Material</h3>
+    <input type="file" id="fileInput"><br>
+    <textarea id="textInput" placeholder="Paste your text here..."></textarea>
+    <button class="btn primary" onclick="processText()">Generate Quiz</button>
+    <button class="btn danger" onclick="clearAll()">Clear</button>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="card">
+    <h3>Generated Quiz</h3>
+    <div id="quizArea">No quiz yet.</div>
+    <button class="btn secondary" onclick="submitQuiz()">Submit</button>
+    <div id="scoreDisplay"></div>
+  </div>
+
+  <!-- Progress Dashboard -->
+  <div class="card">
+    <h3>Progress Dashboard</h3>
+    <p><b>Average Score:</b> <span id="avgScore">—</span></p>
+    <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+    <div id="history"></div>
+    <h4>Recommendations</h4>
+    <div id="recommendations">No data yet.</div>
+  </div>
+
+  <!-- Study Tools -->
+  <div class="card">
+    <h3>Study Structures</h3>
+    <label><b>Flashcards</b></label>
+    <input type="text" id="flashcardInput" placeholder="Enter key term - definition">
+    <button class="btn primary" onclick="addFlashcard()">Add Flashcard</button>
+    <div id="flashcards"></div>
+    
+    <label><b>Notes</b></label>
+    <textarea id="notesInput" placeholder="Write your notes here..."></textarea>
+    <button class="btn secondary" onclick="saveNotes()">Save Notes</button>
+    <div id="notesDisplay"></div>
+    
+    <label><b>Topic Outline</b></label>
+    <textarea id="outlineInput" placeholder="Add bullet points for your outline..."></textarea>
+    <button class="btn primary" onclick="saveOutline()">Save Outline</button>
+    <div id="outlineDisplay"></div>
+  </div>
+</main>
+
+<footer>
+  Prototype built with HTML, CSS, JavaScript (no backend)
+</footer>
+
+<script src="index1.js"></script>
+</body>
+</html>
